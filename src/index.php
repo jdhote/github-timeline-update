@@ -1,7 +1,6 @@
 <?php
 require_once 'functions.php';
 
-// TODO: Implement the form and logic for email registration and verification
 session_start();
 $message = "";
 
@@ -29,7 +28,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 }
 ?>
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -40,7 +38,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <body>
     <div class="card">
         <h1>📬 GH-Timeline Subscription</h1>
-        <p class="subtitle">Stay updated with GitHub activity.Subscribe with your email.</p>
+        <p class="subtitle">Stay updated with GitHub activity. Subscribe with your email.</p>
 
         <form method="post">
             <input type="email" name="email" placeholder="Enter your email" required>
